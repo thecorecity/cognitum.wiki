@@ -17,6 +17,8 @@ The description of each field in the config file is available thanks to json sch
 
 `auth.discord.token` - This token you will get from Discord developers resource in your bot application.
 
+`db.dbtype` - What type of database should you use. Just use the `dev` option for development.
+
 `preferences.cognitum.prefix` - This prefix will be the default for all guilds, unless explicitly specified in the database for a specific guild. Use it to call your bot.
 
 `preferences.cognitum.debug` - Whether to print additional debug information such as database queries.
